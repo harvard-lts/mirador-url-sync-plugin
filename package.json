@@ -1,6 +1,6 @@
 {
   "name": "@harvard-lts/mirador-url-sync-plugin",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "description": "Mirador plugin for Harvard mps-viewer which synchronizes the URL with the canvas ID",
   "module": "dist/es/index.js",
   "files": [
@@ -31,6 +31,7 @@
     "@emotion/styled": "^11.11.0",
     "@mui/material": "^7.0.0",
     "@mui/system": "^7.0.0",
+    "dompurify": "^3.5.1",
     "jquery": "^3.7.0",
     "prop-types": "^15.8.1",
     "react": "^19.0.0",
@@ -40,7 +41,6 @@
     "redux-saga": "^1.2.3"
   },
   "devDependencies": {
-    "@babel/cli": "^7.26.4",
     "@babel/core": "^7.26.0",
     "@babel/preset-env": "^7.21.4",
     "@babel/preset-react": "^7.18.6",
@@ -51,7 +51,7 @@
     "@vitest/coverage-v8": "^4.1.11",
     "@vitest/ui": "^4.1.11",
     "jsdom": "^27.4.0",
-    "mirador": "^4.1.0",
+    "mirador": "~4.2.6",
     "npm-run-all": "^4.1.5",
     "parcel": "^2.14.4",
     "rollup": "^3.29.5",
